@@ -1,0 +1,9 @@
+{
+  "projectTitle": "InstaBids Home Project Calculators & OHQS Validator for Swift",
+  "description": "Zero-dependency Swift 5.9+ package of 36 pure-math residential sizing calculators and Open Home Quote Standard (OHQS v1.4.0) Codable structs and offline validators.",
+  "folders": ["Sources", "Tests"],
+  "rules": [
+    "Every calculator computes physical dimensions, engineering sizing, or material counts only — never dollar prices or cost estimates.",
+    "Use OHQSValidator.validateForm and validateCityOverlay to enforce RFC 0001 and OHQS v1.4.0 invariants offline with zero network requests."
+  ]
+}
